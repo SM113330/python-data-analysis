@@ -1,0 +1,8 @@
+order_id,category,quantity,unit_price
+S001,Books,2,150.00
+S002,Stationery,5,20.00
+S003,Books,1,250.00
+S004,Electronics,1,999.00
+S005,Stationery,3,25.00
+S005,Stationery,3,25.00
+S006,Books,-2,100.00
